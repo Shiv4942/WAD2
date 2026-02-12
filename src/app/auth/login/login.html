@@ -1,0 +1,41 @@
+<div class="login-container">
+  <div class="login-form">
+    <h2>Login</h2>
+    <form (ngSubmit)="onSubmit()">
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input 
+          type="email" 
+          id="email" 
+          [(ngModel)]="email" 
+          name="email" 
+          required 
+          placeholder="Enter your email"
+        >
+      </div>
+      
+      <div class="form-group">
+        <label for="password">Password:</label>
+        <input 
+          type="password" 
+          id="password" 
+          [(ngModel)]="password" 
+          name="password" 
+          required 
+          placeholder="Enter your password"
+        >
+      </div>
+      
+      <button type="submit" class="login-btn">Login</button>
+    </form>
+    
+    <div class="register-link">
+      <p>Don't have an account? <a routerLink="/register">Register here</a></p>
+    </div>
+    
+    <!-- Test navigation -->
+    <button (click)="testNavigation()" style="margin-top: 10px; background: #17a2b8; color: white; padding: 10px; border: none; border-radius: 5px; width: 100%;">
+      Test Navigation to Register
+    </button>
+  </div>
+</div>
